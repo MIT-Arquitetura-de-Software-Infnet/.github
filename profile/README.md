@@ -6,7 +6,6 @@ Esta organização foi concebida para agrupar meus projetos individuais e colabo
 
 ## Projetos
 
-Todos os projetos são organizados em repositórios independentes. Para informações específicas de cada projeto (como equipe, artefatos, contribuição, etc), basta acessar o repositório específico de cada projeto. 
+Todos os projetos são organizados em repositórios independentes. Para informações específicas de cada projeto (como equipe, artefatos, contribuição, etc), basta acessar seu respectivo repositório.
 
-Para demais informações, basta entrar em contato via [LinkedIn](https://www.linkedin.com/in/guilhermemarinho2002/) ou [E-mail](mailto:gmarinho2002@hotmail.com).
-
+Para demais informações, basta entrar em contato com o **Owner** via [LinkedIn](https://www.linkedin.com/in/guilhermemarinho2002/) ou [E-mail](mailto:gmarinho2002@hotmail.com).
