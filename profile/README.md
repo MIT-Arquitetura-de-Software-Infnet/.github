@@ -1,4 +1,4 @@
-# Pós-Graduação MIT em Arquitetura de Software | Instituto Infnet
+# MIT em Arquitetura de Software | Instituto Infnet | 2026/27
 
 ##  Sobre
 
